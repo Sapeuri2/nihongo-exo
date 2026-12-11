@@ -1,10 +1,10 @@
 {
- "version": "7bdf9ff",
- "date": "2026-12-06T02:08:44+00:00",
+ "version": "53b6652",
+ "date": "2026-12-11T01:58:55+00:00",
  "source": "https://github.com/Sapeuri2/nihongo-central",
  "avertissement": "Fichiers gérés par l'agent central : ne pas les modifier dans ce dépôt.",
  "fichiers": {
-  "MOTEUR.md": "63a26bed83c0240d5267c22d5429daab6f6f8bdf",
+  "MOTEUR.md": "6d62a86353ef37b0fe12eed1ad9b4a79e70b4fd2",
   "css/exo.css": "ab4f34b975a09daa45815356785b8d9b97abd488",
   "css/style.css": "0a2af49d9aee05d086fdc2227deb08a7aa8c23ef",
   "css/theme.css": "6f064ac54fb8bdd886c030bc4a079b1a0c1dde5b",
